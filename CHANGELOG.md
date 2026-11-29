@@ -2,6 +2,10 @@
 
 Format SemVer (MAJOR.MINOR.PATCH).
 
+## 2.4.0 — 2026-11-29
+
+- Nou: rezumat vizibil „Ce vede platforma / ce rămâne local” (8 limbi), cu marcaj „fragil” și data ultimei verificări (2026-11-29, doar teste automate cu înlocuitor local al cadrului; playerul real TikTok nu a fost încercat). Fără cereri noi de rețea; test nou `tests/platform-summary.test.mjs`.
+
 ## 2.3.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
