@@ -62,7 +62,7 @@ Scarica `index.html` e aprilo in un browser. La raccolta e l'interfaccia funzion
 
 ## Licenza
 
-MIT per il codice e la struttura dell'applicazione — vedi il file `LICENSE`. Eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
+Apache-2.0 per il codice e la struttura dell'applicazione — vedi il file `LICENSE`. Eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
 
 ## Cronologia / Changelog
 

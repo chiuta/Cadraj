@@ -62,7 +62,7 @@ Descarga `index.html` y ábrelo en un navegador. La colección y la interfaz fun
 
 ## Licencia
 
-MIT para el código y la estructura de la aplicación — véase el archivo `LICENSE`. Las eventuales bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
+Apache-2.0 para el código y la estructura de la aplicación — véase el archivo `LICENSE`. Las eventuales bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
 
 ## Historial / Changelog
 

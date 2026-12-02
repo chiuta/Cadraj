@@ -62,7 +62,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. La collection et l'i
 
 ## Licence
 
-MIT pour le code et la structure de l'application — voir le fichier `LICENSE`. Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
+Apache-2.0 pour le code et la structure de l'application — voir le fichier `LICENSE`. Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
 
 ## Historique / Changelog
 

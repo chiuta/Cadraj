@@ -62,7 +62,7 @@ Lade `index.html` herunter und öffne sie in einem Browser. Sammlung und Oberfl�
 
 ## Lizenz
 
-MIT für den Code und die Struktur der App — siehe Datei `LICENSE`. Gegebenenfalls in der Datei enthaltene Bibliotheken Dritter behalten ihre eigenen Lizenzen.
+Apache-2.0 für den Code und die Struktur der App — siehe Datei `LICENSE`. Gegebenenfalls in der Datei enthaltene Bibliotheken Dritter behalten ihre eigenen Lizenzen.
 
 ## Verlauf / Changelog
 

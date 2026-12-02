@@ -62,7 +62,7 @@ Descarregue `index.html` e abra-o num navegador. A coleção e a interface funci
 
 ## Licença
 
-MIT para o código e a estrutura da aplicação — ver o ficheiro `LICENSE`. Eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
+Apache-2.0 para o código e a estrutura da aplicação — ver o ficheiro `LICENSE`. Eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
 
 ## Histórico / Changelog
 

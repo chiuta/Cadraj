@@ -62,7 +62,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben. A gyűjtem�
 
 ## Licenc
 
-MIT az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlba esetlegesen beépített külső könyvtárak megtartják saját licencüket.
+Apache-2.0 az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlba esetlegesen beépített külső könyvtárak megtartják saját licencüket.
 
 ## Előzmények / Changelog
 
