@@ -24,8 +24,8 @@
   "storageKeys": [
     "cadraj.collection"
   ],
-  "sizeBytes": 812817,
-  "sha256": "fc46a501af58ec502934a5b15c59dc492caa1c42db8743b00352142e6930ac0f",
+  "sizeBytes": 812818,
+  "sha256": "48d9d68e13edfad178c519cf7feabba18648bec6dc0394252761bbae5dd931cb",
   "csp": {
     "present": true,
     "directives": {
