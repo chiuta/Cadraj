@@ -24,13 +24,13 @@
   "storageKeys": [
     "cadraj.collection"
   ],
-  "sizeBytes": 810379,
-  "sha256": "0f7fc4c9fb562a72de871b93d1fc1e02128eb219dcf9aa464da2cf008bf43bac",
+  "sizeBytes": 812817,
+  "sha256": "fc46a501af58ec502934a5b15c59dc492caa1c42db8743b00352142e6930ac0f",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "frame-src": "https://www.tiktok.com",
